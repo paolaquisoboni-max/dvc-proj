@@ -1,0 +1,9 @@
+[core]
+    remote = localremote
+['remote "fuentelocal"']
+    url = /tmp/dvcstore
+['remote "aws-remote"']
+    url = s3://fernandacampo-dvcstore
+    region = us-east-1
+['remote "localremote"']
+    url = /tmp/dvcstore
